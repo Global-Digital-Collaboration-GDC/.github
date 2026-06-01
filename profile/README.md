@@ -4,7 +4,7 @@ Global Digital Collaboration (GDC) uses this GitHub organization to coordinate p
 
 ## Main Site
 
-- [Global Digital Collaboration 2026 site](https://gdc26-organizer-hub.pages.dev/)
+- [Global Digital Collaboration 2026 hub](https://gdc26-hub.pages.dev/)
 - [Site source repository](https://github.com/Global-Digital-Collaboration-GDC/site)
 
 ## Task Force Workspaces
