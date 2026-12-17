@@ -1,11 +1,6 @@
-# Global Digital Collaboration 2026
+# Global Digital Collaboration 
 
-Global Digital Collaboration (GDC) uses this GitHub organization to coordinate public working materials for the 2026 collaboration process, including the main public site and task force workspaces.
-
-## Main Site
-
-- [Global Digital Collaboration 2026 hub](https://gdc26-hub.pages.dev/)
-- [Site source repository](https://github.com/Global-Digital-Collaboration-GDC/site)
+Global Digital Collaboration (GDC) GitHub for Task Forces.
 
 ## Task Force Workspaces
 
@@ -18,13 +13,8 @@ Global Digital Collaboration (GDC) uses this GitHub organization to coordinate p
 
 ### Trust Registries
 
-Trust Registries materials are currently under development.
-
 - [Repository](https://github.com/Global-Digital-Collaboration-GDC/trust-registries)
 - [Wiki](https://github.com/Global-Digital-Collaboration-GDC/trust-registries/wiki)
 - [Discussions](https://github.com/Global-Digital-Collaboration-GDC/trust-registries/discussions)
 - [Issues](https://github.com/Global-Digital-Collaboration-GDC/trust-registries/issues)
 
-## Related Repositories
-
-- [Co-organizers](https://github.com/Global-Digital-Collaboration-GDC/co-organizers)
